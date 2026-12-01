@@ -11,7 +11,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Prefijo/nombre común para identificar todos los recursos del proyecto"
   type        = string
-  default     = "calculadora"
+  default     = "calculadora-ha"
 }
 
 variable "environment" {

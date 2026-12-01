@@ -11,7 +11,7 @@ variable "aws_region" {
 variable "project_name" {
   type        = string
   description = "Nombre base del proyecto para identificar los recursos"
-  default     = "calculadora"
+  default     = "calculadora-ha"
 }
 
 variable "environment" {
@@ -23,7 +23,7 @@ variable "environment" {
 variable "state_bucket_name" {
   type        = string
   description = "Nombre específico para el bucket S3 del estado remoto. Si se deja vacío, se generará uno aleatorio único con prefijo {project_name}-terraform-state-{random}."
-  default     = "infraestructura-calculadora-terraform-state"
+  default     = "calculadora-ha-tfstate-cristian1439"
 }
 
 variable "state_bucket_force_destroy" {
